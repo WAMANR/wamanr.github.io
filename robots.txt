@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wamanr.github.io/sitemap.xml

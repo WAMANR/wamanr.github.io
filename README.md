@@ -1,14 +1,7 @@
 # wamanr.github.io
-M1 racing topdown game with automated cars and procedural generation
 
-# Utilisation
+Le site d'Adil Rouichi, ingénieur IA et automatisation : https://wamanr.github.io
 
-Rendez-vous sur la page https://wamanr.github.io/.
-Il se peut que tout ne marche pas directement, veuillez rafraîchir cette page si des problèmes surviennent (aucune réponse des touches, aucun asset...).
-
-# Jouer
-
-Vous controlez la voiture rouge avec les touches (up,left,down,right) et la voiture verte avec les touches (z,q,s,d).
-
-## Copyrights
-Adil Rouichi et Vahé Avetissian
+- `index.html` : le site, en une seule page, sans dépendance.
+- `course/` : un jeu de course aux voitures autonomes, sur un circuit procédural, fait seul en JavaScript pour le
+  cours de moteur de jeu de la licence informatique de l'université Paris 8. Y jouer : https://wamanr.github.io/course/
